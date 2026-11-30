@@ -1,14 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T12:24:30.000112+00:00",
+  "updated_at": "2026-11-30T14:39:23.464603+00:00",
   "note": "확인된 대회와 출처 검토가 필요한 후보를 분리합니다. null과 미확인은 정보 미확인입니다.",
   "sources": [
     {
       "provider": "프렌즈스크린",
       "source_url": "https://www.friendsscreen.kr/main/kakao-intro",
-      "ok": false,
+      "ok": true,
       "cached": false,
-      "error": "HTTPError",
       "candidate_count": 0,
       "schedule_count": 0
     },
@@ -1266,7 +1265,6 @@
     "registered": 66,
     "unverified_leads": 6,
     "failed_sources": [
-      "프렌즈스크린",
       "SG골프"
     ],
     "skipped_sources": [
