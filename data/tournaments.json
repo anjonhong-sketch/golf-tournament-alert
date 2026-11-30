@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T14:39:23.464603+00:00",
+  "updated_at": "2026-11-30T16:23:22.344790+00:00",
   "note": "확인된 대회와 출처 검토가 필요한 후보를 분리합니다. null과 미확인은 정보 미확인입니다.",
   "sources": [
     {
@@ -116,14 +116,14 @@
       "start_date": "2026-11-10",
       "end_date": "2026-11-30",
       "entry_fee": "M쿠폰 사용 (원화 가격 미확인)",
-      "registration_status": "매장 참여",
+      "registration_status": "접수 마감",
       "amateur_eligible": true,
       "eligibility": "UDR멤버스 매장 회원 대상. 챔피언쉽에서 매장 스크린대회 선택. 11월 30일 오후 10시 종료.",
       "official_url": "https://blog.naver.com/buldangudr/224470461068",
       "source_urls": [
         "https://www.okonms.co.kr/theongc_china/wc_use/c_use_outline.php?championship_idx=8920&home_show=1"
       ],
-      "event_status": "진행 중",
+      "event_status": "종료",
       "verification": "organizer_verified"
     },
     {
@@ -477,7 +477,7 @@
       "official_url": "https://bravogolf.co.kr/kr/match/shop_event_match.jsp",
       "eligibility": "참가 조건과 비용은 매장 확인 필요.",
       "verification": "official_schedule",
-      "event_status": "진행 중"
+      "event_status": "종료"
     },
     {
       "id": "kga-2026-dreampark-7",
