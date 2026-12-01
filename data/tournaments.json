@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T00:07:45.017619+00:00",
+  "updated_at": "2026-12-01T01:51:33.300843+00:00",
   "note": "확인된 대회와 출처 검토가 필요한 후보를 분리합니다. null과 미확인은 정보 미확인입니다.",
   "sources": [
     {
@@ -16,7 +16,7 @@
       "source_url": "https://news.golfzon.com/ko/category/press-center/press-release/",
       "ok": true,
       "cached": false,
-      "candidate_count": 7,
+      "candidate_count": 6,
       "schedule_count": 0
     },
     {
@@ -1242,28 +1242,13 @@
       "registration_status": "미확인",
       "amateur_eligible": null,
       "verification": "candidate_link_only"
-    },
-    {
-      "id": "2849bee122d20eefdd0427cd",
-      "provider": "골프존",
-      "title": "골프존, 팔도페스티벌 시즌2 ‘PAR에서 홀인원까지, 칠 때마다 쌓이는 팔도상금’ 개최",
-      "official_url": "https://news.golfzon.com/ko/%ea%b3%a8%ed%94%84%ec%a1%b4-%ed%8c%94%eb%8f%84%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c-%ec%8b%9c%ec%a6%8c2-par%ec%97%90%ec%84%9c-%ed%99%80%ec%9d%b8%ec%9b%90%ea%b9%8c%ec%a7%80-%ec%b9%a0-%eb%95%8c",
-      "category": "스크린골프",
-      "region": "미확인",
-      "entry_fee": null,
-      "start_date": null,
-      "end_date": null,
-      "event_status": "미확인",
-      "registration_status": "미확인",
-      "amateur_eligible": null,
-      "verification": "candidate_link_only"
     }
   ],
   "duplicates_suppressed": 17,
   "coverage_audit": {
     "scope": "검색된 자료와 등록 목록 비교. 전국 대회 전체 대비 누락률이 아닙니다.",
     "registered": 66,
-    "unverified_leads": 6,
+    "unverified_leads": 5,
     "failed_sources": [
       "SG골프"
     ],
@@ -1316,11 +1301,6 @@
       },
       {
         "title": "골프존, ‘2026 신한투자증권 GTOUR’ 7차 대회 마무리.. 최민욱, 통산 16승으로 김홍택과 역대 최다승 타이!",
-        "discovery_url": null,
-        "provider": "골프존"
-      },
-      {
-        "title": "골프존, 팔도페스티벌 시즌2 ‘PAR에서 홀인원까지, 칠 때마다 쌓이는 팔도상금’ 개최",
         "discovery_url": null,
         "provider": "골프존"
       }
