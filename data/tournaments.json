@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T00:56:48.562087+00:00",
+  "updated_at": "2026-12-02T02:14:53.813600+00:00",
   "note": "확인된 대회와 출처 검토가 필요한 후보를 분리합니다. null과 미확인은 정보 미확인입니다.",
   "sources": [
     {
@@ -16,7 +16,7 @@
       "source_url": "https://news.golfzon.com/ko/category/press-center/press-release/",
       "ok": true,
       "cached": false,
-      "candidate_count": 6,
+      "candidate_count": 7,
       "schedule_count": 0
     },
     {
@@ -1184,6 +1184,21 @@
       "verification": "candidate_link_only"
     },
     {
+      "id": "415e3cfca5366ce2fc8c4bda",
+      "provider": "골프존",
+      "title": "골프존, ‘2026 신한투자증권 GTOUR 챔피언십’ 개최..시즌 대미 장식할 마지막 승부!",
+      "official_url": "https://news.golfzon.com/ko/%ea%b3%a8%ed%94%84%ec%a1%b4-2026-%ec%8b%a0%ed%95%9c%ed%88%ac%ec%9e%90%ec%a6%9d%ea%b6%8c-gtour-%ec%b1%94%ed%94%bc%ec%96%b8%ec%8b%ad-%ea%b0%9c%ec%b5%9c-%ec%8b%9c%ec%a6%8c-%eb%8c%80",
+      "category": "스크린골프",
+      "region": "미확인",
+      "entry_fee": null,
+      "start_date": null,
+      "end_date": null,
+      "event_status": "미확인",
+      "registration_status": "미확인",
+      "amateur_eligible": null,
+      "verification": "candidate_link_only"
+    },
+    {
       "id": "1ada932c0b394cde917482de",
       "provider": "골프존",
       "title": "골프존 ‘2026 쓰리에이치 GTOUR MIXED’ 7차 대회, 심현우 16언더파로 정상 등극",
@@ -1248,7 +1263,7 @@
   "coverage_audit": {
     "scope": "검색된 자료와 등록 목록 비교. 전국 대회 전체 대비 누락률이 아닙니다.",
     "registered": 66,
-    "unverified_leads": 5,
+    "unverified_leads": 6,
     "failed_sources": [
       "SG골프"
     ],
@@ -1281,6 +1296,11 @@
     "review_queue": [
       {
         "title": "골프존 차이나 오픈",
+        "discovery_url": null,
+        "provider": "골프존"
+      },
+      {
+        "title": "골프존, ‘2026 신한투자증권 GTOUR 챔피언십’ 개최..시즌 대미 장식할 마지막 승부!",
         "discovery_url": null,
         "provider": "골프존"
       },
