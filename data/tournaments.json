@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T13:21:33.276217+00:00",
+  "updated_at": "2026-12-06T15:03:42.282379+00:00",
   "note": "확인된 대회와 출처 검토가 필요한 후보를 분리합니다. null과 미확인은 정보 미확인입니다.",
   "sources": [
     {
@@ -261,7 +261,7 @@
       "official_url": "https://bcsports.bucheon.go.kr/site/program/board/basicboard/view?boardid=1213743&boardtypeid=27658&currentpage=1&menuid=163002004001&pagesize=10",
       "eligibility": "예선 11월 2일~12월 6일, 대한민국 국민 누구나 참여 가능. 시상은 부천 거주·재직 및 사전 QR 등록 조건 적용. 결선은 12월 20일.",
       "event_status": "진행 중",
-      "registration_status": "접수 중",
+      "registration_status": "접수 마감",
       "verification": "organizer_verified"
     },
     {
