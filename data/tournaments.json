@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T00:00:03.515739+00:00",
+  "updated_at": "2026-12-07T01:22:06.992822+00:00",
   "note": "확인된 대회와 출처 검토가 필요한 후보를 분리합니다. null과 미확인은 정보 미확인입니다.",
   "sources": [
     {
@@ -1184,6 +1184,21 @@
       "verification": "candidate_link_only"
     },
     {
+      "id": "4e640168b345d44528d12abd",
+      "provider": "골프존",
+      "title": "골프존, ‘2026 롯데렌터카 WGTOUR 챔피언십’ 성료..이진경 시즌 최종전 우승!",
+      "official_url": "https://news.golfzon.com/ko/%ea%b3%a8%ed%94%84%ec%a1%b4-2026-%eb%a1%af%eb%8d%b0%eb%a0%8c%ed%84%b0%ec%b9%b4-wgtour-%ec%b1%94%ed%94%bc%ec%96%b8%ec%8b%ad-%ec%84%b1%eb%a3%8c-%ec%9d%b4%ec%a7%84%ea%b2%bd-%ec%8b%9c",
+      "category": "스크린골프",
+      "region": "미확인",
+      "entry_fee": null,
+      "start_date": null,
+      "end_date": null,
+      "event_status": "미확인",
+      "registration_status": "미확인",
+      "amateur_eligible": null,
+      "verification": "candidate_link_only"
+    },
+    {
       "id": "7a4bb9afb57e38dcefae3c6c",
       "provider": "골프존",
       "title": "골프존문화재단, ‘아이들 웃음소리 가득’ 2026 희망행복나눔 페스티벌 성료",
@@ -1257,21 +1272,6 @@
       "registration_status": "미확인",
       "amateur_eligible": null,
       "verification": "candidate_link_only"
-    },
-    {
-      "id": "1913ec3df81e2130fb608def",
-      "provider": "골프존",
-      "title": "골프존, ‘2026 신한투자증권 GTOUR’ 7차 대회 마무리.. 최민욱, 통산 16승으로 김홍택과 역대 최다승 타이!",
-      "official_url": "https://news.golfzon.com/ko/%ea%b3%a8%ed%94%84%ec%a1%b4-2026-%ec%8b%a0%ed%95%9c%ed%88%ac%ec%9e%90%ec%a6%9d%ea%b6%8c-gtour-7%ec%b0%a8-%eb%8c%80%ed%9a%8c-%eb%a7%88%eb%ac%b4%eb%a6%ac-%ec%b5%9c%eb%af%bc%ec%9a%b1",
-      "category": "스크린골프",
-      "region": "미확인",
-      "entry_fee": null,
-      "start_date": null,
-      "end_date": null,
-      "event_status": "미확인",
-      "registration_status": "미확인",
-      "amateur_eligible": null,
-      "verification": "candidate_link_only"
     }
   ],
   "duplicates_suppressed": 17,
@@ -1315,6 +1315,11 @@
         "provider": "골프존"
       },
       {
+        "title": "골프존, ‘2026 롯데렌터카 WGTOUR 챔피언십’ 성료..이진경 시즌 최종전 우승!",
+        "discovery_url": null,
+        "provider": "골프존"
+      },
+      {
         "title": "골프존문화재단, ‘아이들 웃음소리 가득’ 2026 희망행복나눔 페스티벌 성료",
         "discovery_url": null,
         "provider": "골프존"
@@ -1336,11 +1341,6 @@
       },
       {
         "title": "골프존, ‘2026 롯데렌터카 WGTOUR’ 7차 대회 성료.. 박단유, 최종라운드 11언더파 맹타로 통산 9승 달성!",
-        "discovery_url": null,
-        "provider": "골프존"
-      },
-      {
-        "title": "골프존, ‘2026 신한투자증권 GTOUR’ 7차 대회 마무리.. 최민욱, 통산 16승으로 김홍택과 역대 최다승 타이!",
         "discovery_url": null,
         "provider": "골프존"
       }
