@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T23:02:14.715354+00:00",
+  "updated_at": "2026-12-07T00:00:03.515739+00:00",
   "note": "확인된 대회와 출처 검토가 필요한 후보를 분리합니다. null과 미확인은 정보 미확인입니다.",
   "sources": [
     {
@@ -16,7 +16,7 @@
       "source_url": "https://news.golfzon.com/ko/category/press-center/press-release/",
       "ok": true,
       "cached": false,
-      "candidate_count": 7,
+      "candidate_count": 8,
       "schedule_count": 0
     },
     {
@@ -1184,6 +1184,21 @@
       "verification": "candidate_link_only"
     },
     {
+      "id": "7a4bb9afb57e38dcefae3c6c",
+      "provider": "골프존",
+      "title": "골프존문화재단, ‘아이들 웃음소리 가득’ 2026 희망행복나눔 페스티벌 성료",
+      "official_url": "https://news.golfzon.com/ko/%ea%b3%a8%ed%94%84%ec%a1%b4%eb%ac%b8%ed%99%94%ec%9e%ac%eb%8b%a8-%ec%95%84%ec%9d%b4%eb%93%a4-%ec%9b%83%ec%9d%8c%ec%86%8c%eb%a6%ac-%ea%b0%80%eb%93%9d-2026-%ed%9d%ac%eb%a7%9d%ed%96%89",
+      "category": "스크린골프",
+      "region": "미확인",
+      "entry_fee": null,
+      "start_date": null,
+      "end_date": null,
+      "event_status": "미확인",
+      "registration_status": "미확인",
+      "amateur_eligible": null,
+      "verification": "candidate_link_only"
+    },
+    {
       "id": "415e3cfca5366ce2fc8c4bda",
       "provider": "골프존",
       "title": "골프존, ‘2026 신한투자증권 GTOUR 챔피언십’ 개최..시즌 대미 장식할 마지막 승부!",
@@ -1263,7 +1278,7 @@
   "coverage_audit": {
     "scope": "검색된 자료와 등록 목록 비교. 전국 대회 전체 대비 누락률이 아닙니다.",
     "registered": 66,
-    "unverified_leads": 6,
+    "unverified_leads": 7,
     "failed_sources": [
       "SG골프"
     ],
@@ -1296,6 +1311,11 @@
     "review_queue": [
       {
         "title": "골프존 차이나 오픈",
+        "discovery_url": null,
+        "provider": "골프존"
+      },
+      {
+        "title": "골프존문화재단, ‘아이들 웃음소리 가득’ 2026 희망행복나눔 페스티벌 성료",
         "discovery_url": null,
         "provider": "골프존"
       },
