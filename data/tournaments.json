@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T14:03:57.445629+00:00",
+  "updated_at": "2026-12-09T15:58:02.944897+00:00",
   "note": "확인된 대회와 출처 검토가 필요한 후보를 분리합니다. null과 미확인은 정보 미확인입니다.",
   "sources": [
     {
@@ -183,14 +183,14 @@
       "start_date": "2026-11-05",
       "end_date": "2026-12-09",
       "entry_fee": null,
-      "registration_status": "매장 참여",
+      "registration_status": "접수 마감",
       "amateur_eligible": true,
       "official_url": "https://www.friendsscreen.kr/main/kakao-intro",
       "source_urls": [
         "https://www.etnews.com/20261109000068"
       ],
       "eligibility": "퀀텀 매장에서 로그인한 뒤 공식대회 메뉴에서 참여. 지정 2개 코스 18홀씩 완주.",
-      "event_status": "진행 중",
+      "event_status": "종료",
       "verification": "organizer_verified"
     },
     {
