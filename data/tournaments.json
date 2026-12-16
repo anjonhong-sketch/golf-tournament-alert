@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T17:50:11.244999+00:00",
+  "updated_at": "2026-12-16T19:00:06.417184+00:00",
   "note": "확인된 대회와 출처 검토가 필요한 후보를 분리합니다. null과 미확인은 정보 미확인입니다.",
   "sources": [
     {
@@ -31,8 +31,9 @@
     {
       "provider": "대한골프협회",
       "source_url": "https://kgagolf.or.kr/web/life/schedule",
-      "ok": true,
+      "ok": false,
       "cached": false,
+      "error": "HTTPError",
       "candidate_count": 0,
       "schedule_count": 0
     },
@@ -1250,7 +1251,8 @@
     "registered": 66,
     "unverified_leads": 5,
     "failed_sources": [
-      "SG골프"
+      "SG골프",
+      "대한골프협회"
     ],
     "skipped_sources": [
       "웹 검색",
