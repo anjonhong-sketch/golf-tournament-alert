@@ -1,5 +1,19 @@
 [
   {
+    "id": "friends-cheonan-baekseok-24",
+    "provider": "프렌즈스크린 백석점",
+    "title": "프렌즈스크린 백석점 우리매장대회 제24회",
+    "category": "스크린골프",
+    "region": "충남 천안시 서북구 한들1로 87 백석동 중앙마트 2층",
+    "start_date": "2026-12-10",
+    "end_date": "2027-01-11",
+    "entry_fee": null,
+    "registration_status": "미확인",
+    "amateur_eligible": null,
+    "official_url": "https://pcmap.place.naver.com/place/1849344940/feed",
+    "eligibility": "매장 공지에서 대회 기간 확인. 참가 조건과 참가비는 매장 확인 필요."
+  },
+  {
     "id": "diwc-2026-science-daedeok-1",
     "provider": "대덕복지센터",
     "title": "제1회 사이언스대덕골프장 골프대회",
