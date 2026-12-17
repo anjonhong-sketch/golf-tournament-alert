@@ -48,6 +48,7 @@ SEARCH_TERMS = [
     "충남 시장배 골프대회", "지역 골프대회 참가 모집",
 ]
 LOCAL_TERMS = [
+    "천안 프렌즈스크린 백석점 우리매장대회",
     "천안 스크린대회", "천안 스크린 대회", "천안 매장대회",
     "천안 아마추어 골프대회", "충남 골프대회", "대전 골프대회",
     "천안시장배 골프대회", "천안시 골프협회장배", "천안 직장인 골프대회",
@@ -354,6 +355,22 @@ def audit_coverage(verified, candidates, checks):
     }
 
 
+def recurring_store_review(events, today):
+    provider = "프렌즈스크린 백석점"
+    rounds = [event for event in events
+              if event["provider"] == provider
+              and re.search(r"우리\s*매장\s*대회", event["title"])
+              and event.get("end_date")
+              and date.fromisoformat(event["end_date"]) >= today + timedelta(days=7)]
+    if rounds:
+        return []
+    return [{
+        "provider": provider,
+        "source_url": "https://pcmap.place.naver.com/place/1849344940/feed",
+        "reason": "앞으로 7일을 넘겨 이어지는 등록 대회가 없습니다. 매장 소식에서 다음 회차를 확인해 주세요.",
+    }]
+
+
 def collect(previous, now, offline=False):
     today = now.astimezone(KST).date()
     verified = [event_status(event, today) for event in json.loads(VERIFIED.read_text(encoding="utf-8"))]
@@ -433,7 +450,8 @@ def collect(previous, now, offline=False):
         "note": "확인된 대회와 출처 검토가 필요한 후보를 분리합니다. null과 미확인은 정보 미확인입니다.",
         "sources": checks, "tournaments": verified, "candidates": candidates,
         "duplicates_suppressed": duplicate_count,
-        "coverage_audit": {**audit_coverage(verified, candidates, checks), "official_changes_to_review": official_changes},
+        "coverage_audit": {**audit_coverage(verified, candidates, checks), "official_changes_to_review": official_changes,
+                           "recurring_stores_to_review": recurring_store_review(verified, today)},
     }
 
 
@@ -445,6 +463,8 @@ def main():
     args = parser.parse_args()
     previous = json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.exists() else {}
     payload = collect(previous, datetime.now(timezone.utc), args.offline)
+    for review in payload["coverage_audit"]["recurring_stores_to_review"]:
+        print(f"::warning title={review['provider']} 다음 대회 확인::{review['reason']} {review['source_url']}")
     temporary = OUTPUT.with_suffix(".tmp")
     temporary.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temporary.replace(OUTPUT)
