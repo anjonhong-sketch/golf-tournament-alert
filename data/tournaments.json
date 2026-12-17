@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T05:48:41.528243+00:00",
+  "updated_at": "2026-12-17T05:50:56.564396+00:00",
   "note": "확인된 대회와 출처 검토가 필요한 후보를 분리합니다. null과 미확인은 정보 미확인입니다.",
   "sources": [
     {
@@ -1476,6 +1476,7 @@
         ],
         "source_url": "https://www.kmagf.co.kr/tour/schedule"
       }
-    ]
+    ],
+    "recurring_stores_to_review": []
   }
 }
