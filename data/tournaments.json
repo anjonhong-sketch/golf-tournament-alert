@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T14:59:27.388347+00:00",
+  "updated_at": "2026-12-18T15:52:41.341680+00:00",
   "note": "확인된 대회와 출처 검토가 필요한 후보를 분리합니다. null과 미확인은 정보 미확인입니다.",
   "sources": [
     {
@@ -223,7 +223,7 @@
       "eligibility": "참가 자격 미확인. 매장 문의 042-527-8848.",
       "registration_status": "미확인",
       "verification": "official_schedule",
-      "event_status": "진행 중"
+      "event_status": "종료"
     },
     {
       "id": "titleist-2026-korea-final",
