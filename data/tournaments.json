@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T01:00:27.592519+00:00",
+  "updated_at": "2026-12-19T02:01:39.872523+00:00",
   "note": "확인된 대회와 출처 검토가 필요한 후보를 분리합니다. null과 미확인은 정보 미확인입니다.",
   "sources": [
     {
@@ -16,7 +16,7 @@
       "source_url": "https://news.golfzon.com/ko/category/press-center/press-release/",
       "ok": true,
       "cached": false,
-      "candidate_count": 6,
+      "candidate_count": 7,
       "schedule_count": 0
     },
     {
@@ -1200,6 +1200,21 @@
       "verification": "candidate_link_only"
     },
     {
+      "id": "50131180c2a843ed6eebf2be",
+      "provider": "골프존",
+      "title": "골프존, ‘2026 골프존 차이나 오픈’ 2라운드 종료… 김민수·지한솔·홍현지 1언더파 공동 선두",
+      "official_url": "https://news.golfzon.com/ko/%ea%b3%a8%ed%94%84%ec%a1%b4-2026-%ea%b3%a8%ed%94%84%ec%a1%b4-%ec%b0%a8%ec%9d%b4%eb%82%98-%ec%98%a4%ed%94%88-2%eb%9d%bc%ec%9a%b4%eb%93%9c-%ec%a2%85%eb%a3%8c-%ea%b9%80",
+      "category": "스크린골프",
+      "region": "미확인",
+      "entry_fee": null,
+      "start_date": null,
+      "end_date": null,
+      "event_status": "미확인",
+      "registration_status": "미확인",
+      "amateur_eligible": null,
+      "verification": "candidate_link_only"
+    },
+    {
       "id": "6f4964961e0b3833d206e1b3",
       "provider": "골프존",
       "title": "골프존, ‘2026 골프존 차이나 오픈’ 1라운드 종료… 태국 짜라위 분짠 2언더파 단독 선두",
@@ -1264,7 +1279,7 @@
   "coverage_audit": {
     "scope": "검색된 자료와 등록 목록 비교. 전국 대회 전체 대비 누락률이 아닙니다.",
     "registered": 67,
-    "unverified_leads": 5,
+    "unverified_leads": 6,
     "failed_sources": [
       "SG골프"
     ],
@@ -1297,6 +1312,11 @@
     "review_queue": [
       {
         "title": "골프존 차이나 오픈",
+        "discovery_url": null,
+        "provider": "골프존"
+      },
+      {
+        "title": "골프존, ‘2026 골프존 차이나 오픈’ 2라운드 종료… 김민수·지한솔·홍현지 1언더파 공동 선두",
         "discovery_url": null,
         "provider": "골프존"
       },
