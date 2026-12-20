@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T08:18:01.477063+00:00",
+  "updated_at": "2026-12-20T15:17:23.551310+00:00",
   "note": "확인된 대회와 출처 검토가 필요한 후보를 분리합니다. null과 미확인은 정보 미확인입니다.",
   "sources": [
     {
@@ -16,7 +16,7 @@
       "source_url": "https://news.golfzon.com/ko/category/press-center/press-release/",
       "ok": true,
       "cached": false,
-      "candidate_count": 8,
+      "candidate_count": 9,
       "schedule_count": 0
     },
     {
@@ -90,7 +90,7 @@
       "amateur_eligible": null,
       "verification": "official_schedule",
       "official_url": "https://screen.sggolf.com/store/cupList",
-      "event_status": "진행 중",
+      "event_status": "종료",
       "registration_status": "미확인"
     },
     {
@@ -276,7 +276,7 @@
       "amateur_eligible": true,
       "official_url": "https://bcsports.bucheon.go.kr/site/program/board/basicboard/view?boardid=1213743&boardtypeid=27658&currentpage=1&menuid=163002004001&pagesize=10",
       "eligibility": "예선 11월 2일~12월 6일, 대한민국 국민 누구나 참여 가능. 시상은 부천 거주·재직 및 사전 QR 등록 조건 적용. 결선은 12월 20일.",
-      "event_status": "진행 중",
+      "event_status": "종료",
       "registration_status": "접수 마감",
       "verification": "organizer_verified"
     },
@@ -1200,6 +1200,21 @@
       "verification": "candidate_link_only"
     },
     {
+      "id": "648ae711602ab13c11c518c4",
+      "provider": "골프존",
+      "title": "홍현지, 최종 18번 홀 극적 버디…‘2026 골프존 차이나 오픈’ 사상 첫 한국인 챔피언 등극",
+      "official_url": "https://news.golfzon.com/ko/%ed%99%8d%ed%98%84%ec%a7%80-%ec%b5%9c%ec%a2%85-18%eb%b2%88-%ed%99%80-%ea%b7%b9%ec%a0%81-%eb%b2%84%eb%94%942026-%ea%b3%a8%ed%94%84%ec%a1%b4-%ec%b0%a8%ec%9d%b4%eb%82%98-%ec%98%a4",
+      "category": "스크린골프",
+      "region": "미확인",
+      "entry_fee": null,
+      "start_date": null,
+      "end_date": null,
+      "event_status": "미확인",
+      "registration_status": "미확인",
+      "amateur_eligible": null,
+      "verification": "candidate_link_only"
+    },
+    {
       "id": "4e4afc0704bb0f2a6237fd22",
       "provider": "골프존",
       "title": "‘2026 골프존 차이나 오픈’ 3R, 배용준 65타로 단독 선두 도약…홍현지 2타 차 추격",
@@ -1294,7 +1309,7 @@
   "coverage_audit": {
     "scope": "검색된 자료와 등록 목록 비교. 전국 대회 전체 대비 누락률이 아닙니다.",
     "registered": 67,
-    "unverified_leads": 7,
+    "unverified_leads": 8,
     "failed_sources": [
       "SG골프"
     ],
@@ -1327,6 +1342,11 @@
     "review_queue": [
       {
         "title": "골프존 차이나 오픈",
+        "discovery_url": null,
+        "provider": "골프존"
+      },
+      {
+        "title": "홍현지, 최종 18번 홀 극적 버디…‘2026 골프존 차이나 오픈’ 사상 첫 한국인 챔피언 등극",
         "discovery_url": null,
         "provider": "골프존"
       },
