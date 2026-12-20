@@ -1,14 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T23:08:21.478648+00:00",
+  "updated_at": "2026-12-20T01:58:39.094185+00:00",
   "note": "확인된 대회와 출처 검토가 필요한 후보를 분리합니다. null과 미확인은 정보 미확인입니다.",
   "sources": [
     {
       "provider": "프렌즈스크린",
       "source_url": "https://www.friendsscreen.kr/main/kakao-intro",
-      "ok": false,
+      "ok": true,
       "cached": false,
-      "error": "HTTPError",
       "candidate_count": 0,
       "schedule_count": 0
     },
@@ -17,7 +16,7 @@
       "source_url": "https://news.golfzon.com/ko/category/press-center/press-release/",
       "ok": true,
       "cached": false,
-      "candidate_count": 7,
+      "candidate_count": 8,
       "schedule_count": 0
     },
     {
@@ -1201,6 +1200,21 @@
       "verification": "candidate_link_only"
     },
     {
+      "id": "4e4afc0704bb0f2a6237fd22",
+      "provider": "골프존",
+      "title": "‘2026 골프존 차이나 오픈’ 3R, 배용준 65타로 단독 선두 도약…홍현지 2타 차 추격",
+      "official_url": "https://news.golfzon.com/ko/2026-%ea%b3%a8%ed%94%84%ec%a1%b4-%ec%b0%a8%ec%9d%b4%eb%82%98-%ec%98%a4%ed%94%88-3r-%eb%b0%b0%ec%9a%a9%ec%a4%80-65%ed%83%80%eb%a1%9c-%eb%8b%a8%eb%8f%85-%ec%84%a0%eb%91%90-%eb%8f%84",
+      "category": "스크린골프",
+      "region": "미확인",
+      "entry_fee": null,
+      "start_date": null,
+      "end_date": null,
+      "event_status": "미확인",
+      "registration_status": "미확인",
+      "amateur_eligible": null,
+      "verification": "candidate_link_only"
+    },
+    {
       "id": "50131180c2a843ed6eebf2be",
       "provider": "골프존",
       "title": "골프존, ‘2026 골프존 차이나 오픈’ 2라운드 종료… 김민수·지한솔·홍현지 1언더파 공동 선두",
@@ -1280,9 +1294,8 @@
   "coverage_audit": {
     "scope": "검색된 자료와 등록 목록 비교. 전국 대회 전체 대비 누락률이 아닙니다.",
     "registered": 67,
-    "unverified_leads": 6,
+    "unverified_leads": 7,
     "failed_sources": [
-      "프렌즈스크린",
       "SG골프"
     ],
     "skipped_sources": [
@@ -1314,6 +1327,11 @@
     "review_queue": [
       {
         "title": "골프존 차이나 오픈",
+        "discovery_url": null,
+        "provider": "골프존"
+      },
+      {
+        "title": "‘2026 골프존 차이나 오픈’ 3R, 배용준 65타로 단독 선두 도약…홍현지 2타 차 추격",
         "discovery_url": null,
         "provider": "골프존"
       },
