@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T11:13:51.073567+00:00",
+  "updated_at": "2026-12-29T18:55:52.388680+00:00",
   "note": "확인된 대회와 출처 검토가 필요한 후보를 분리합니다. null과 미확인은 정보 미확인입니다.",
   "sources": [
     {
@@ -105,7 +105,7 @@
       "amateur_eligible": null,
       "verification": "official_schedule",
       "official_url": "https://screen.sggolf.com/store/cupList",
-      "event_status": "진행 중",
+      "event_status": "종료",
       "registration_status": "미확인"
     },
     {
